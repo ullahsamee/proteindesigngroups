@@ -3087,6 +3087,30 @@ const jobsData = [
             "protein-design",
             "detected"
         ]
+    },
+    {
+        "id": "job_joanna_slusky_1796550762718",
+        "labInfo": {
+            "pi": "Joanna Slusky",
+            "institution": "University of Kansas",
+            "country": "🇺🇸 United States",
+            "website": "https://molecularbiosciences.ku.edu/people/joanna-slusky"
+        },
+        "position": {
+            "title": "Open Position (graduate student)",
+            "type": "phd",
+            "deadline": "See website"
+        },
+        "description": {
+            "summary": "cribe the types of training you will receive as a graduate student, and one other will describe your academic background and future goals. Your mentor will be heavily involved in preparing some of these additional documents, and several letters of recommendation are additionally required, so you mus..."
+        },
+        "application": {
+            "url": "https://molecularbiosciences.ku.edu/predoctoral-fellowship-list"
+        },
+        "tags": [
+            "protein-design",
+            "detected"
+        ]
     }
 ];
 
