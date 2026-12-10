@@ -3111,6 +3111,30 @@ const jobsData = [
             "protein-design",
             "detected"
         ]
+    },
+    {
+        "id": "job_william_degrado_1796920179847",
+        "labInfo": {
+            "pi": "William DeGrado",
+            "institution": "University of California San Francisco",
+            "country": "🇺🇸 United States",
+            "website": "https://pharm.ucsf.edu/degrado"
+        },
+        "position": {
+            "title": "Open Position (postdoc)",
+            "type": "postdoc",
+            "deadline": "See website"
+        },
+        "description": {
+            "summary": "Employees, including staff, faculty, residents, fellows, postdoctoral scholars, and student employees should contact Disability Management Services (DMS) external site (opens in a new window) for disability-related accommodations and workplace support by emailing HRDMS@ucsf.edu external site (opens in a new window) or calling (415) 476-2621...."
+        },
+        "application": {
+            "url": "https://ophd.ucsf.edu/accessibility-resources"
+        },
+        "tags": [
+            "protein-design",
+            "detected"
+        ]
     }
 ];
 
